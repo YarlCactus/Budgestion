@@ -1,0 +1,16 @@
+# Builds et fichiers générés
+build/
+dist/
+*.apk
+*.aab
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Éditeur
+.vscode/
+
+# Clés de signature (ne jamais publier)
+*.jks
+*.keystore
